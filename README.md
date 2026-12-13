@@ -2,5 +2,5 @@
 
 | 规则名称 | 规则数 | 文件大小 | TXT文件 |
 | :--- | :--- | :--- | :--- |
-| `cnipv4` | **21619** | 336K | [下载 txt](rules/ipv4.txt) |
-| `cnipv6` | **8973** | 164K | [下载 txt](rules/ipv6.txt) |
+| `cnipv4` | **21632** | 336K | [下载 txt](rules/ipv4.txt) |
+| `cnipv6` | **8988** | 164K | [下载 txt](rules/ipv6.txt) |
